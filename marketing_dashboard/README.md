@@ -12,7 +12,7 @@ You only need Python 3. There is nothing to install.
 python app.py
 ```
 
-Run it from the repository root.
+Run it from the repository root, where `app.py` lives.
 
 The browser opens at http://localhost:8000/marketing_dashboard/index.html. Don't open `index.html` directly from disk, because the browser will block the CSV loading.
 
@@ -68,7 +68,3 @@ novastyle/
     ├── style.css
     └── README.md
 ```
-
-## Roadmap
-
-CEO, CFO and COO dashboards will be added to this repository. Their menu links won't work until those pages exist.
